@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KrisC-BTC Wallet</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; background-color: #f9f9f9; }
+        .container { max-width: 600px; margin: auto; padding: 20px; border: 2px solid #333; border-radius: 10px; background-color: #fff; }
+        h1 { color: #333; }
+        p { font-size: 1.2em; }
+        code { font-family: monospace; background-color: #f4f4f4; padding: 5px; border-radius: 5px; display: inline-block; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>KrisC-BTC</h1>
+        <p>BTC Address:</p>
+        <code>186XqVoL7TGxR3osoo4xn32wbYtb527raY</code>
+        <p>Share this address to receive BTC!</p>
+    </div>
+</body>
+</html>
